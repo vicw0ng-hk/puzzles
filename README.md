@@ -8,7 +8,7 @@ Feel free to reach out for hints/collab.
 
 | Month | Puzzle | Official Solution | Writeup | Solved? | Tools I used | Who am I on the board? | Difficulty IMO |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2611 | [Pressure Points](https://www.janestreet.com/puzzles/shadowboxing-index/) | TBA |  | ✅ | GPT | `vsh` | Hard |
+| 2612 | [Pressure Points](https://www.janestreet.com/puzzles/shadowboxing-index/) | TBA |  | ✅ | GPT | `vsh` | Hard |
 | 2611 | [Pressure Points](https://www.janestreet.com/puzzles/pressure-points-index/) | [Solution](https://www.janestreet.com/puzzles/pressure-points-solution/) |  | ✅ | GPT | `vsh` | Medium |
 | 2610 | [It's a Metric, Too](https://www.janestreet.com/puzzles/it-s-a-metric-too-index/) | [Solution](https://www.janestreet.com/puzzles/it-s-a-metric-too-solution/) |  | ✅ | Python | `vsh` | Medium |
 | 2609 | [Hint Singles](https://www.janestreet.com/puzzles/hint-singles-index/) | [Solution](https://www.janestreet.com/puzzles/hint-singles-solution/) |  | ✅ | Google | `vsh` | Medium |

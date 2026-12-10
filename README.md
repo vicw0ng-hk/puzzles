@@ -8,7 +8,8 @@ Feel free to reach out for hints/collab.
 
 | Month | Puzzle | Official Solution | Writeup | Solved? | Tools I used | Who am I on the board? | Difficulty IMO |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2611 | [Pressure Points](https://www.janestreet.com/puzzles/pressure-points-index/) | TBA |  | ✅ | GPT | `vsh` | Medium |
+| 2611 | [Pressure Points](https://www.janestreet.com/puzzles/shadowboxing-index/) | TBA |  | ✅ | GPT | `vsh` | Hard |
+| 2611 | [Pressure Points](https://www.janestreet.com/puzzles/pressure-points-index/) | [Solutions](https://www.janestreet.com/puzzles/pressure-points-solution/) |  | ✅ | GPT | `vsh` | Medium |
 | 2610 | [It's a Metric, Too](https://www.janestreet.com/puzzles/it-s-a-metric-too-index/) | [Solution](https://www.janestreet.com/puzzles/it-s-a-metric-too-solution/) |  | ✅ | Python | `vsh` | Medium |
 | 2609 | [Hint Singles](https://www.janestreet.com/puzzles/hint-singles-index/) | [Solution](https://www.janestreet.com/puzzles/hint-singles-solution/) |  | ✅ | Google | `vsh` | Medium |
 | 2608 | [Andy's Morning Stroll](https://www.janestreet.com/puzzles/andys-afternoon-amble-index/) | [Solution](https://www.janestreet.com/puzzles/andys-afternoon-amble-solution/) |  | ✅ | Pen and Paper | `vsh` | Medium |
